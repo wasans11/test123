@@ -1,0 +1,9 @@
+streamlit
+catboost
+pandas
+numpy
+scipy
+groq
+plotly
+holidays
+requests
